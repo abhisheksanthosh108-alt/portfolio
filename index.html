@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #558999, #0e89b9);
+  color: #333;
+}
+
+/* CARDS */
+table {
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
+/* CARD STYLE */
+table[bgcolor="white"] {
+  background: rgba(255,255,255,0.9);
+}
+
+/* HOVER EFFECT */
+table[bgcolor="white"]:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* NAVBAR */
+table[bgcolor="black"] {
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+}
+
+table[bgcolor="black"] a {
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+table[bgcolor="black"] a:hover {
+  color: #38bdf8 !important;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* HEADINGS */
+h1 { color: #2563eb; }
+h2 { color: #38bdf8; }
+h3 { color: #1e293b; }
+
+/* PROJECT CARDS */
+td[bgcolor="white"]:hover {
+  background: #e0f2fe;
+}
+
+/* PROFILE BOX */
+td[bgcolor="#f5f5f5"] {
+  background: linear-gradient(135deg, #7ef8c5, #e1ff5d);
+}
+
+/* BUTTON STYLE */
+#contact a, #resume a {
+  padding: 8px 16px;
+  border: 1px solid #38bdf8;
+  border-radius: 20px;
+  color: #38bdf8;
+  font-weight: 500;
+}
+
+#contact a:hover, #resume a:hover {
+  background: #38bdf8;
+  color: white !important;
+}
+
+/* DIVIDER */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, #38bdf8, #2563eb);
+}
+
+/* 🔥 SCROLL BUTTON */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+#topBtn:hover {
+  transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<table width="100%" bgcolor="black" cellpadding="15">
+<tr>
+<td><font color="cyan" size="4"><b>MyPortfolio</b></font></td>
+<td align="right">
+<a href="#about">About</a> |
+<a href="#skills">Skills</a> |
+<a href="#projects">Projects</a> |
+<a href="#resume">Resume</a> |
+<a href="#contact">Contact</a>
+</td>
+</tr>
+</table>
+
+<br><br><br>
+
+<!-- HERO -->
+<table width="80%" align="center" bgcolor="white" cellpadding="40">
+<tr>
+<td width="60%">
+<h1>Hello, I'm <font color="#2563eb">Abhishek Santhosh</font></h1>
+<h3>BCA Student | Python & Django Learner</h3>
+<p>Focused on building simple and useful web applications.</p>
+</td>
+
+<td width="40%" align="center" bgcolor="#f5f5f5">
+<h3>👨‍💻 Profile</h3>
+<hr width="50%">
+<p>Web Developer</p>
+<p>Python Enthusiast</p>
+<p>Django Learner</p>
+</td>
+</tr>
+</table>
+
+<br><br><br>
+
+<!-- ABOUT + SKILLS -->
+<table width="80%" align="center" cellpadding="30">
+<tr>
+
+<td width="50%" bgcolor="white">
+<h2 id="about">About Me</h2>
+<hr width="30%" align="left">
+<p>I am a BCA student passionate about web development...</p>
+</td>
+
+<td width="50%" bgcolor="white">
+<h2 id="skills">Skills</h2>
+<hr width="30%">
+<ul>
+<li>Python</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>SQL</li>
+<li>Django</li>
+</ul>
+</td>
+
+</tr>
+</table>
+
+<br><br><br>
+
+<!-- PROJECTS -->
+<h2 align="center" id="projects">Projects</h2>
+<br>
+
+<table width="80%" align="center" cellpadding="20">
+
+<tr>
+<td bgcolor="white" align="center">
+<h3>📚 Smart Study Planner</h3>
+<p>Django-based study management system.</p>
+</td>
+</tr>
+
+<tr><td><br></td></tr>
+
+<tr>
+<td bgcolor="white" align="center">
+<h3>🔐 Login System</h3>
+<p>Simple Python authentication system.</p>
+</td>
+</tr>
+
+<tr><td><br></td></tr>
+
+<tr>
+<td bgcolor="white" align="center">
+<h3>🌐 Portfolio Website</h3>
+<p>Responsive portfolio using HTML.</p>
+</td>
+</tr>
+
+</table>
+
+<br><br><br>
+
+<!-- RESUME -->
+<h2 align="center" id="resume">Resume</h2>
+<br>
+
+<table width="60%" align="center" cellpadding="30" bgcolor="white">
+<tr>
+<td align="center">
+
+<h3>📄 My Resume</h3>
+<p>You can view or download my resume below.</p>
+
+<a href="resume.pdf" target="_blank">👀 View Resume</a>
+
+<br><br>
+
+<a href="resume.pdf" download>⬇ Download Resume</a>
+
+</td>
+</tr>
+</table>
+
+<br><br><br>
+
+<!-- CONTACT -->
+<h2 align="center" id="contact">Contact</h2>
+<br>
+
+<table width="60%" align="center" cellpadding="30" bgcolor="white">
+<tr>
+<td align="center">
+
+<p>📧 abhisheksathosh108@gmail.com</p>
+
+<a href="https://linkedin.com/in/abhishek-santhosh-a37106404">LinkedIn</a> |
+<a href="https://github.com/abhisheksanthosh108-alt">GitHub</a>
+
+</td>
+</tr>
+</table>
+
+<br><br><br>
+
+<!-- FOOTER -->
+<table width="100%" bgcolor="black" cellpadding="15">
+<tr>
+<td align="center">
+<font color="white">© 2026 Abhishek Santhosh</font>
+</td>
+</tr>
+</table>
+
+<!-- SCROLL BUTTON -->
+<button onclick="topFunction()" id="topBtn">↑</button>
+
+<script>
+let btn = document.getElementById("topBtn");
+
+window.onscroll = function() {
+  if (document.documentElement.scrollTop > 200) {
+    btn.style.display = "block";
+  } else {
+    btn.style.display = "none";
+  }
+};
+
+function topFunction() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
